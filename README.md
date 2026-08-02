@@ -86,6 +86,6 @@ Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzad
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/javier-ferrández-quesada-966a70411)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:javierferrandezquesada@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=06B6D4)](https:/javierferrandez.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=06B6D4)](https://javierferrandez.dev)
 
 </div>
