@@ -1,40 +1,91 @@
-<!-- ========================================================================= -->
-<!-- ⚙️ CONFIGURACIÓN COMPLETADA PARA: Javier Ferrández Quesada                -->
-<!-- Usuario GitHub: javierferrandezquesada                                     -->
-<!-- ========================================================================= -->
-
 <div align="center">
-  <!-- Banner Superior Animado (Capsule Render) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,32,24&height=230&section=header&text=¡Hola,%20soy%20Javier%20Ferrández%20Quesada!%20👋&fontSize=34&animation=fadeIn&fontColor=ffffff&desc=Senior%20Full%20Stack%20Developer%20|%20Cloud%20%26%20AI%20Enthusiast&descSize=18&descAlignY=70" width="100%" alt="Header Banner" />
 
-  <br />
+# Hola, soy Javier Ferrández 👋
+### Desarrollador Frontend · React & Tailwind CSS
 
-  <!-- Animación de Texto (Readme Typing SVG) -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=%F0%9F%9A%80+Apasionado+por+construir+software+escalable;%F0%9F%9B%A0%EF%B8%8F+Especialista+en+React%2C+Node.js+y+Cloud;%E2%98%95+Convertidor+oficial+de+caf%C3%A9+en+c%C3%B3digo" alt="Typing SVG" />
-  </a>
+**De la sala de soporte al código en producción.**
 
-  <br />
+<br>
 
-  <!-- Badges de Redes Sociales Breves -->
-  <a href="https://linkedin.com/in/javierferrandezquesada" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://javierferrandezquesada.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=gatsby&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:javierferrandezquesada@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+![Status](https://img.shields.io/badge/Status-Construyendo_con_React_%26_Tailwind-06B6D4?style=flat-square&labelColor=0D1117)
+![Education](https://img.shields.io/badge/Educación-Estudiando_DAM-3178C6?style=flat-square&labelColor=0D1117)
+![Location](https://img.shields.io/badge/Disponibilidad-Abierto_a_oportunidades-F7DF1E?style=flat-square&labelColor=0D1117&logoColor=black)
 
 </div>
 
-<br />
+<br>
 
----
+## 🧭 Sobre mí
 
-## 👨‍💻 Sobre Mí
+Antes de escribir mi primer componente en React, pasé años en soporte de sistemas e infraestructura, diagnosticando incidencias, sosteniendo sistemas en producción bajo presión y hablando con usuarios reales que solo querían que "las cosas funcionaran". Esa etapa no fue una parada previa a mi carrera como desarrollador: es la base sobre la que construyo cada interfaz. Me enseñó a pensar en capas, a anticipar el error antes de que ocurra y a no perder de vista que detrás de cada pantalla hay una persona intentando resolver algo.
 
-```text
-> Senior Full Stack Developer centrado en construir arquitecturas escalables, 
-  interfaces web de alto rendimiento y soluciones cloud eficientes.
+Hoy canalizo esa lógica hacia el frontend moderno. Construyo interfaces con **React** y **Tailwind CSS**, cuido el detalle en cada layout responsive y complemento mi práctica diaria con una formación oficial en **DAM (Desarrollo de Aplicaciones Multiplataforma)**, que me da una visión más amplia del ciclo de vida completo del software. No solo escribo componentes limpios: entiendo por qué deben serlo.
+
+<br>
+
+## 🛠️ Stack Tecnológico
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+
+**Herramientas & Sistemas**
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+**En Aprendizaje (DAM)**
+
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=E76F00)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+<br>
+
+## 🧩 Trayectoria
+
+```
+Fase 1 · Soporte Técnico & Sistemas
+├─ Diagnóstico y resolución de incidencias críticas
+├─ Comprensión profunda de sistemas e infraestructura
+└─ Empatía real con el usuario final
+
+Fase 2 · Frontend & Desarrollo (Presente)
+├─ Interfaces reactivas con React
+├─ Componentes reutilizables y layout responsive con Tailwind
+└─ Formación oficial en DAM
+```
+
+<br>
+
+## 🚀 Enfoque actual
+
+Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzadas con **Tailwind CSS** y desarrollando proyectos de software como parte de mi formación en **DAM**. Mi objetivo a corto plazo es seguir afianzando buenas prácticas de frontend mientras profundizo en el ciclo completo de desarrollo de aplicaciones.
+
+<br>
+
+## 📊 Estadísticas
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=javierferrandez&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierferrandez&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
+
+</div>
+
+<br>
+
+## 📬 Contacto
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/tu-usuario)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:tu-correo@example.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=06B6D4)](https://tu-portfolio.com)
+
+</div>
