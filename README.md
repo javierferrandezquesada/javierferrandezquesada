@@ -1,15 +1,19 @@
 <div align="center">
 
-# Hola, soy Javier Ferrández 👋
-### Desarrollador Frontend · React & Tailwind CSS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Javier Ferrández — Desarrollador Frontend (React y Tailwind CSS). Estudiante de 2º de DAM, ganador del Hackathon de Tecnologías Accesibles e Inclusivas de Alicante 2026 en la categoría de medios de comunicación.">
+</picture>
 
-**De la sala de soporte al código en producción.**
-
-<br>
+<br><br>
 
 ![Status](https://img.shields.io/badge/Status-Construyendo_con_React_%26_Tailwind-06B6D4?style=flat-square&labelColor=0D1117)
-![Education](https://img.shields.io/badge/Educación-Estudiando_DAM-3178C6?style=flat-square&labelColor=0D1117)
-![Location](https://img.shields.io/badge/Disponibilidad-Abierto_a_oportunidades-F7DF1E?style=flat-square&labelColor=0D1117&logoColor=black)
+![Hackathon](https://img.shields.io/badge/🏆_Ganador-HTAI26_·_Medios_de_comunicación-F7DF1E?style=flat-square&labelColor=0D1117)
+![Education](https://img.shields.io/badge/Educación-2º_DAM_→_Ing._Informática-3178C6?style=flat-square&labelColor=0D1117)
+![Availability](https://img.shields.io/badge/Disponibilidad-Abierto_a_oportunidades-10B981?style=flat-square&labelColor=0D1117)
+
+**De la sala de soporte al código en producción.**
 
 </div>
 
@@ -17,9 +21,19 @@
 
 ## 🧭 Sobre mí
 
-Antes de escribir mi primer componente en React, pasé años en soporte de sistemas e infraestructura, diagnosticando incidencias, sosteniendo sistemas en producción bajo presión y hablando con usuarios reales que solo querían que "las cosas funcionaran". Esa etapa no fue una parada previa a mi carrera como desarrollador: es la base sobre la que construyo cada interfaz. Me enseñó a pensar en capas, a anticipar el error antes de que ocurra y a no perder de vista que detrás de cada pantalla hay una persona intentando resolver algo.
+Antes de escribir mi primer componente en React, pasé años en soporte de sistemas e infraestructura: diagnosticando incidencias, sosteniendo sistemas en producción bajo presión y hablando con usuarios reales que solo querían que "las cosas funcionaran". Esa etapa no fue una parada previa a mi carrera como desarrollador: es la base sobre la que construyo cada interfaz. Me enseñó a pensar en capas, a anticipar el error antes de que ocurra y a no perder de vista que detrás de cada pantalla hay una persona intentando resolver algo.
 
-Hoy canalizo esa lógica hacia el frontend moderno. Construyo interfaces con **React** y **Tailwind CSS**, cuido el detalle en cada layout responsive y complemento mi práctica diaria con una formación oficial en **DAM (Desarrollo de Aplicaciones Multiplataforma)**, que me da una visión más amplia del ciclo de vida completo del software. No solo escribo componentes limpios: entiendo por qué deben serlo.
+Hoy canalizo esa lógica hacia el frontend moderno. Construyo interfaces con **React** y **Tailwind CSS**, cuido el detalle en cada layout responsive y complemento mi práctica diaria con la formación oficial en **DAM (Desarrollo de Aplicaciones Multiplataforma)**, que me da una visión más amplia del ciclo de vida completo del software. No solo escribo componentes limpios: entiendo por qué deben serlo.
+
+<br>
+
+## 🏆 Hackathon de Tecnologías Accesibles e Inclusivas · Alicante 2026
+
+**Ganador en la categoría de medios de comunicación** del *I Hackathon de Tecnologías Accesibles e Inclusivas* (HTAI26), organizado por **DXC Technology** e **ITI** con la colaboración de la **Universidad de Alicante** y el **Parque Científico de Alicante**.
+
+Durante varios días, 18 equipos multidisciplinares de estudiantes con y sin discapacidad trabajaron sobre seis retos reales. El nuestro, el de medios de comunicación, iba de facilitar el acceso a la información y la navegación por la prensa digital. Nuestra respuesta fue un **periódico digital para todos**: un medio pensado desde el primer momento para que cualquier persona pueda leerlo y navegarlo, sean cuales sean sus capacidades.
+
+> Para mí fue la prueba de que la accesibilidad no es un extra: es lo que separa una interfaz que funciona de una que funciona *para todo el mundo*.
 
 <br>
 
@@ -40,7 +54,7 @@ Hoy canalizo esa lógica hacia el frontend moderno. Construyo interfaces con **R
 ![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-**En Aprendizaje (DAM)**
+**En aprendizaje (DAM)**
 
 ![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=E76F00)
 ![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
@@ -58,14 +72,28 @@ Fase 1 · Soporte Técnico & Sistemas
 Fase 2 · Frontend & Desarrollo (Presente)
 ├─ Interfaces reactivas con React
 ├─ Componentes reutilizables y layout responsive con Tailwind
-└─ Formación oficial en DAM
+├─ 2º de DAM (Desarrollo de Aplicaciones Multiplataforma)
+└─ 🏆 Ganador HTAI26 · Medios de comunicación
+
+Fase 3 · Siguiente paso
+└─ Ingeniería Informática
 ```
+
+<br>
+
+## 🌍 Idiomas
+
+| Idioma | Nivel |
+| --- | --- |
+| 🇪🇸 Español | Nativo |
+| 🇬🇧 Inglés | C1 · Trinity College London |
+| Valenciano | B1 |
 
 <br>
 
 ## 🚀 Enfoque actual
 
-Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzadas con **Tailwind CSS** y desarrollando proyectos de software como parte de mi formación en **DAM**. Mi objetivo a corto plazo es seguir afianzando buenas prácticas de frontend mientras profundizo en el ciclo completo de desarrollo de aplicaciones.
+Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzadas con **Tailwind CSS** y poniendo la **accesibilidad** en el centro de cómo diseño cada componente. En paralelo termino 2º de DAM y preparo el salto a **Ingeniería Informática**, para profundizar en el ciclo completo de desarrollo de software.
 
 <br>
 
@@ -73,8 +101,8 @@ Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzad
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=javierferrandez&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierferrandez&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=javierferrandezquesada&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierferrandezquesada&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" width="48%" />
 
 </div>
 
@@ -84,8 +112,8 @@ Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzad
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/javier-ferrández-quesada-966a70411)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:javierferrandezquesada@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/javier-ferr%C3%A1ndez-quesada-966a70411/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:javierferrandezquesada@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=06B6D4)](https://javierferrandez.dev)
 
 </div>
