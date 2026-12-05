@@ -29,7 +29,7 @@ Hoy canalizo esa lógica hacia el frontend moderno. Construyo interfaces con **R
 
 ## 🏆 Hackathon de Tecnologías Accesibles e Inclusivas · Alicante 2026
 
-**Ganador en la categoría de medios de comunicación** del *I Hackathon de Tecnologías Accesibles e Inclusivas* (HTAI26), organizado por **DXC Technology** e **ITI** con la colaboración de la **Universidad de Alicante** y el **Parque Científico de Alicante**.
+**Ganador en la categoría de medios de comunicación con el equipo Fondo Sur** en el *I Hackathon de Tecnologías Accesibles e Inclusivas* (HTAI26), organizado por **DXC Technology** e **ITI** con la colaboración de la **Universidad de Alicante** y el **Parque Científico de Alicante**.
 
 Durante varios días, 18 equipos multidisciplinares de estudiantes con y sin discapacidad trabajaron sobre seis retos reales. El nuestro, el de medios de comunicación, iba de facilitar el acceso a la información y la navegación por la prensa digital. Nuestra respuesta fue un **periódico digital para todos**: un medio pensado desde el primer momento para que cualquier persona pueda leerlo y navegarlo, sean cuales sean sus capacidades.
 
@@ -73,7 +73,7 @@ Fase 2 · Frontend & Desarrollo (Presente)
 ├─ Interfaces reactivas con React
 ├─ Componentes reutilizables y layout responsive con Tailwind
 ├─ 2º de DAM (Desarrollo de Aplicaciones Multiplataforma)
-└─ 🏆 Ganador HTAI26 · Medios de comunicación
+└─ 🏆 Ganador HTAI26 · Medios de comunicación (equipo Fondo Sur)
 
 Fase 3 · Siguiente paso
 └─ Ingeniería Informática
@@ -97,14 +97,15 @@ Estoy construyendo aplicaciones SPA con **React**, explorando interfaces avanzad
 
 <br>
 
-## 📊 Estadísticas
+<h2 align="center">🐍 Contribuciones</h2>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=javierferrandezquesada&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de GitHub" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierferrandezquesada&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" width="48%" />
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javierferrandezquesada/javierferrandezquesada/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javierferrandezquesada/javierferrandezquesada/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/javierferrandezquesada/javierferrandezquesada/output/github-snake.svg" alt="Serpiente animada que se come el gráfico de contribuciones de GitHub" width="100%" />
+  </picture>
+</p>
 
 <br>
 
