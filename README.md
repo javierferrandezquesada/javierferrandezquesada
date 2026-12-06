@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" width="100%" alt="Retrato vectorial de Javier Ferrández con escáner animado, junto a su ficha: Desarrollador Web y Multiplataforma, estudiante de 2º de DAM en EFA El Campico y ganador del #HTAI26 en el reto de medios de comunicación con el equipo Fondo Sur.">
+  <img src="./dark.svg" width="100%" alt="Retrato ASCII de Javier Ferrández junto a su ficha: Desarrollador Web y Multiplataforma, estudiante de 2º de DAM en EFA El Campico y ganador del #HTAI26 en el reto de medios de comunicación con el equipo Fondo Sur.">
 </picture>
 
 <br><br>
